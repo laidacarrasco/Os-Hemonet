@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="HemoNetLevel2Test" time="1.154" tests="5" errors="0" skipped="0" failures="1" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/test-classes:/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/classes:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/ubuntu/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/ubuntu/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/ubuntu/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/local/sdkman/candidates/java/25.0.3-tem/lib"/>
+    <property name="sun.java.command" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/surefire/surefirebooter-20261210200206677_3.jar /workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/surefire 2026-12-10T20-02-06_567-jvmRun1 surefire-20261210200206677_1tmp surefire_0-20261210200206677_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/test-classes:/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/classes:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/ubuntu/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/ubuntu/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/ubuntu/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/ubuntu"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/usr/local/sdkman/candidates/java/25.0.3-tem"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2/target/surefire/surefirebooter-20261210200206677_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.3+9-LTS"/>
+    <property name="user.name" value="ubuntu"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.18.58.1-microsoft-standard-WSL2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.3+9"/>
+    <property name="localRepository" value="/home/ubuntu/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level2"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.3+9-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="bloodUnitExpiresAfterConfiguredLifetime" classname="HemoNetLevel2Test" time="0.26">
+    <system-out><![CDATA[[EXPIRY] Unit #1 (O_NEG - PLAQUETAS) EXPIRED
+]]></system-out>
+  </testcase>
+  <testcase name="shortShelfLifeComponentExpiresBeforeLongShelfLifeComponent" classname="HemoNetLevel2Test" time="0.444">
+    <failure message="expected: not equal but was: &lt;EXPIRED&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: not equal but was: <EXPIRED>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotEquals.failEqual(AssertNotEquals.java:282)
+	at org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:267)
+	at org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:262)
+	at org.junit.jupiter.api.Assertions.assertNotEquals(Assertions.java:2909)
+	at HemoNetLevel2Test.shortShelfLifeComponentExpiresBeforeLongShelfLifeComponent(HemoNetLevel2Test.java:50)
+]]></failure>
+    <system-out><![CDATA[[EXPIRY] Unit #2 (A_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #1 (A_POS - PLAQUETAS) EXPIRED
+]]></system-out>
+  </testcase>
+  <testcase name="consumedUnitDoesNotIncrementExpiredCounter" classname="HemoNetLevel2Test" time="0.003"/>
+  <testcase name="simulationWithExpirationCompletesWithoutDeadlock" classname="HemoNetLevel2Test" time="0.263">
+    <system-out><![CDATA[[EXPIRY] Unit #4 (O_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #1 (O_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #7 (A_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #10 (A_POS - HEMATIES) EXPIRED
+[HOSPITAL-1] REQUESTS 1x O_NEG (HEMATIES) [URGENT]
+[HOSPITAL-2] REQUESTS 1x O_NEG (HEMATIES) [URGENT]
+[CENTRAL] Batch #1 (+24) | Available: 20
+[EXPIRY] Unit #13 (B_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #16 (B_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #19 (AB_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #22 (AB_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #25 (O_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #28 (O_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #31 (A_NEG - HEMATIES) EXPIRED
+[CENTRAL] Batch #2 (+24) | Available: 37
+[EXPIRY] Unit #34 (A_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #37 (B_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #40 (B_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #43 (AB_NEG - HEMATIES) EXPIRED
+[HOSPITAL-1] REQUESTS 1x O_POS (PLAQUETAS) [ROUTINE]
+[EXPIRY] Unit #46 (AB_POS - HEMATIES) EXPIRED
+[HOSPITAL-2] REQUESTS 1x O_POS (PLAQUETAS) [ROUTINE]
+[CENTRAL] RESERVED 1x O_POS (PLAQUETAS) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-1] ACQUIRED unit #5 (O_POS - PLAQUETAS) | State: RESERVED -> IN_HOSPITAL
+[EXPIRY] Unit #2 (O_NEG - PLAQUETAS) EXPIRED
+[CENTRAL] RESERVED 1x O_POS (PLAQUETAS) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-1] CONSUMED unit #5 (O_POS - PLAQUETAS) | State: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-2] ACQUIRED unit #29 (O_POS - PLAQUETAS) | State: RESERVED -> IN_HOSPITAL
+[HOSPITAL-2] CONSUMED unit #29 (O_POS - PLAQUETAS) | State: IN_HOSPITAL -> CONSUMED
+[EXPIRY] Unit #8 (A_NEG - PLAQUETAS) EXPIRED
+[HOSPITAL-1] REQUESTS 1x A_NEG (PLASMA) [ROUTINE]
+[CENTRAL] RESERVED 1x A_NEG (PLASMA) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-2] REQUESTS 1x A_NEG (PLASMA) [ROUTINE]
+[HOSPITAL-1] ACQUIRED unit #9 (A_NEG - PLASMA) | State: RESERVED -> IN_HOSPITAL
+[CENTRAL] RESERVED 1x A_NEG (PLASMA) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-2] ACQUIRED unit #33 (A_NEG - PLASMA) | State: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMED unit #9 (A_NEG - PLASMA) | State: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-2] CONSUMED unit #33 (A_NEG - PLASMA) | State: IN_HOSPITAL -> CONSUMED
+[EXPIRY] Unit #11 (A_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #14 (B_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #17 (B_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #49 (O_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #52 (O_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #20 (AB_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #23 (AB_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #55 (A_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #58 (A_POS - HEMATIES) EXPIRED
+[CENTRAL] Batch #3 (+24) | Available: 41
+[EXPIRY] Unit #61 (B_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #64 (B_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #67 (AB_NEG - HEMATIES) EXPIRED
+[EXPIRY] Unit #70 (AB_POS - HEMATIES) EXPIRED
+[EXPIRY] Unit #26 (O_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #32 (A_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #35 (A_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #3 (O_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #6 (O_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #12 (A_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #15 (B_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #18 (B_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #21 (AB_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #24 (AB_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #27 (O_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #30 (O_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #36 (A_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #38 (B_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #39 (B_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #41 (B_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #42 (B_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #44 (AB_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #45 (AB_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #47 (AB_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #48 (AB_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #50 (O_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #51 (O_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #53 (O_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #54 (O_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #56 (A_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #57 (A_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #59 (A_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #60 (A_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #62 (B_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #63 (B_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #65 (B_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #66 (B_POS - PLASMA) EXPIRED
+[EXPIRY] Unit #68 (AB_NEG - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #69 (AB_NEG - PLASMA) EXPIRED
+[EXPIRY] Unit #71 (AB_POS - PLAQUETAS) EXPIRED
+[EXPIRY] Unit #72 (AB_POS - PLASMA) EXPIRED
+
+=== LEVEL 2 FINAL SUMMARY ===
+Requests served: 4
+Units reserved in central: 4
+Central available stock remaining: 0
+Expired units: 68
+HOSPITAL-1 -> acquired: 2 | consumed: 2 | in fridge: 0
+HOSPITAL-2 -> acquired: 2 | consumed: 2 | in fridge: 0
+]]></system-out>
+  </testcase>
+  <testcase name="centralInventorySkipsAlreadyExpiredUnits" classname="HemoNetLevel2Test" time="0.049">
+    <system-out><![CDATA[[EXPIRY] Unit #1 (O_NEG - PLAQUETAS) EXPIRED
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="HemoNetLevel1Test" time="0.613" tests="6" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/test-classes:/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/classes:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/ubuntu/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/ubuntu/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/ubuntu/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/local/sdkman/candidates/java/25.0.3-tem/lib"/>
+    <property name="sun.java.command" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/surefire/surefirebooter-20261210191358304_3.jar /workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/surefire 2026-12-10T19-13-55_762-jvmRun1 surefire-20261210191358304_1tmp surefire_0-20261210191358304_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/test-classes:/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/classes:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/ubuntu/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/ubuntu/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/ubuntu/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/ubuntu/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/ubuntu"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/usr/local/sdkman/candidates/java/25.0.3-tem"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1/target/surefire/surefirebooter-20261210191358304_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.3+9-LTS"/>
+    <property name="user.name" value="ubuntu"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.18.58.1-microsoft-standard-WSL2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.3+9"/>
+    <property name="localRepository" value="/home/ubuntu/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="/workspaces/asier/containers/Operating-Systems-PBL/hemonet-level1"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.3+9-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="bloodUnitValidAndInvalidTransitions" classname="HemoNetLevel1Test" time="0.185"/>
+  <testcase name="hospitalFridgeAcquireAndConsumePreservesInvariants" classname="HemoNetLevel1Test" time="0.034">
+    <system-out><![CDATA[[HOSPITAL-1] ADQUIRIDA unidad #10 (A_POS - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] ADQUIRIDA unidad #11 (A_POS - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #10 (A_POS - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+]]></system-out>
+  </testcase>
+  <testcase name="requestQueueReturnsNullWhenClosedAndEmpty" classname="HemoNetLevel1Test" time="0.034"/>
+  <testcase name="fullSimulationCompletesWithoutDeadlock" classname="HemoNetLevel1Test" time="0.251">
+    <system-out><![CDATA[[CENTRAL] Lote #1 (+24) | Disponible: 24
+[HOSPITAL-1] PIDE 1x O_NEG (HEMATIES) [URGENT]
+[HOSPITAL-3] PIDE 1x O_NEG (HEMATIES) [URGENT]
+[HOSPITAL-2] PIDE 1x O_NEG (HEMATIES) [URGENT]
+[CENTRAL] RESERVA 1x O_NEG (HEMATIES) -> HOSPITAL-1 (URGENT)
+[HOSPITAL-1] ADQUIRIDA unidad #1 (O_NEG - HEMATIES) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #1 (O_NEG - HEMATIES) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] Lote #2 (+24) | Disponible: 47
+[HOSPITAL-1] PIDE 1x O_POS (PLAQUETAS) [ROUTINE]
+[CENTRAL] RESERVA 1x O_POS (PLAQUETAS) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-1] ADQUIRIDA unidad #5 (O_POS - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #5 (O_POS - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-1] PIDE 1x A_NEG (PLASMA) [ROUTINE]
+[CENTRAL] RESERVA 1x A_NEG (PLASMA) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-1] ADQUIRIDA unidad #9 (A_NEG - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #9 (A_NEG - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] Lote #3 (+24) | Disponible: 69
+[HOSPITAL-1] PIDE 1x A_POS (HEMATIES) [URGENT]
+[CENTRAL] RESERVA 1x A_POS (HEMATIES) -> HOSPITAL-1 (URGENT)
+[HOSPITAL-1] ADQUIRIDA unidad #10 (A_POS - HEMATIES) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #10 (A_POS - HEMATIES) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-3] PIDE 1x O_POS (PLAQUETAS) [ROUTINE]
+[HOSPITAL-2] PIDE 1x O_POS (PLAQUETAS) [ROUTINE]
+[CENTRAL] RESERVA 1x O_POS (PLAQUETAS) -> HOSPITAL-3 (ROUTINE)
+[HOSPITAL-3] ADQUIRIDA unidad #29 (O_POS - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[CENTRAL] RESERVA 1x O_POS (PLAQUETAS) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-2] ADQUIRIDA unidad #53 (O_POS - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-2] CONSUMIDA unidad #53 (O_POS - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-3] CONSUMIDA unidad #29 (O_POS - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] Lote #4 (+24) | Disponible: 90
+[HOSPITAL-1] PIDE 1x B_NEG (PLAQUETAS) [ROUTINE]
+[CENTRAL] RESERVA 1x B_NEG (PLAQUETAS) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-1] ADQUIRIDA unidad #14 (B_NEG - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #14 (B_NEG - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-2] PIDE 1x A_NEG (PLASMA) [ROUTINE]
+[HOSPITAL-3] PIDE 1x A_NEG (PLASMA) [ROUTINE]
+[CENTRAL] RESERVA 1x A_NEG (PLASMA) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-2] ADQUIRIDA unidad #33 (A_NEG - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[CENTRAL] RESERVA 1x A_NEG (PLASMA) -> HOSPITAL-3 (ROUTINE)
+[HOSPITAL-3] ADQUIRIDA unidad #57 (A_NEG - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-2] CONSUMIDA unidad #33 (A_NEG - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-3] CONSUMIDA unidad #57 (A_NEG - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-1] PIDE 1x B_POS (PLASMA) [ROUTINE]
+[CENTRAL] RESERVA 1x B_POS (PLASMA) -> HOSPITAL-1 (ROUTINE)
+[HOSPITAL-1] ADQUIRIDA unidad #18 (B_POS - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-1] CONSUMIDA unidad #18 (B_POS - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] Lote #5 (+24) | Disponible: 110
+[HOSPITAL-2] PIDE 1x A_POS (HEMATIES) [URGENT]
+[HOSPITAL-3] PIDE 1x A_POS (HEMATIES) [URGENT]
+[CENTRAL] RESERVA 1x A_POS (HEMATIES) -> HOSPITAL-2 (URGENT)
+[HOSPITAL-2] ADQUIRIDA unidad #34 (A_POS - HEMATIES) | Estado: RESERVED -> IN_HOSPITAL
+[CENTRAL] RESERVA 1x A_POS (HEMATIES) -> HOSPITAL-3 (URGENT)
+[HOSPITAL-2] CONSUMIDA unidad #34 (A_POS - HEMATIES) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-3] ADQUIRIDA unidad #58 (A_POS - HEMATIES) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-3] CONSUMIDA unidad #58 (A_POS - HEMATIES) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-2] PIDE 1x B_NEG (PLAQUETAS) [ROUTINE]
+[CENTRAL] RESERVA 1x B_NEG (PLAQUETAS) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-3] PIDE 1x B_NEG (PLAQUETAS) [ROUTINE]
+[HOSPITAL-2] ADQUIRIDA unidad #38 (B_NEG - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-2] CONSUMIDA unidad #38 (B_NEG - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] RESERVA 1x B_NEG (PLAQUETAS) -> HOSPITAL-3 (ROUTINE)
+[HOSPITAL-3] ADQUIRIDA unidad #62 (B_NEG - PLAQUETAS) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-3] CONSUMIDA unidad #62 (B_NEG - PLAQUETAS) | Estado: IN_HOSPITAL -> CONSUMED
+[CENTRAL] Lote #6 (+24) | Disponible: 130
+[HOSPITAL-2] PIDE 1x B_POS (PLASMA) [ROUTINE]
+[CENTRAL] RESERVA 1x B_POS (PLASMA) -> HOSPITAL-2 (ROUTINE)
+[HOSPITAL-2] ADQUIRIDA unidad #42 (B_POS - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-2] CONSUMIDA unidad #42 (B_POS - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+[HOSPITAL-3] PIDE 1x B_POS (PLASMA) [ROUTINE]
+[CENTRAL] RESERVA 1x B_POS (PLASMA) -> HOSPITAL-3 (ROUTINE)
+[HOSPITAL-3] ADQUIRIDA unidad #66 (B_POS - PLASMA) | Estado: RESERVED -> IN_HOSPITAL
+[HOSPITAL-3] CONSUMIDA unidad #66 (B_POS - PLASMA) | Estado: IN_HOSPITAL -> CONSUMED
+
+=== RESUMEN FINAL NIVEL 1 ===
+Peticiones atendidas: 16
+Unidades reservadas en central: 16
+Stock central disponible restante: 128
+HOSPITAL-1 -> adquiridas: 6 | consumidas: 6 | en nevera: 0
+HOSPITAL-2 -> adquiridas: 5 | consumidas: 5 | en nevera: 0
+HOSPITAL-3 -> adquiridas: 5 | consumidas: 5 | en nevera: 0
+]]></system-out>
+  </testcase>
+  <testcase name="requestQueueRespectsPriorityThenSequence" classname="HemoNetLevel1Test" time="0.002"/>
+  <testcase name="concurrentReservationsNeverDuplicateOrOversell" classname="HemoNetLevel1Test" time="0.009"/>
+</testsuite>

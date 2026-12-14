@@ -1,0 +1,4 @@
+{
+    "name": "Java",
+    "image": "registry.gitlab.com/mu-bd-ce/devcontainers/java:s1"
+}

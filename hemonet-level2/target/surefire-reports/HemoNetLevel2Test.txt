@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: HemoNetLevel2Test
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.154 s <<< FAILURE! -- in HemoNetLevel2Test
+HemoNetLevel2Test.shortShelfLifeComponentExpiresBeforeLongShelfLifeComponent -- Time elapsed: 0.444 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not equal but was: <EXPIRED>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotEquals.failEqual(AssertNotEquals.java:282)
+	at org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:267)
+	at org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:262)
+	at org.junit.jupiter.api.Assertions.assertNotEquals(Assertions.java:2909)
+	at HemoNetLevel2Test.shortShelfLifeComponentExpiresBeforeLongShelfLifeComponent(HemoNetLevel2Test.java:50)
+
